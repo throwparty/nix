@@ -31,9 +31,16 @@ jobs:
         with:
           filters: |
             nix:
-              - 'nix/**'
+              - '*.nix'
+              - 'flake.lock'
+              - 'justfile'
+              - 'overlays/**'
+              - 'packages/**'
+              - 'shells/**'
             workflows:
               - '.github/workflows/**'
+              - '.github/actions/**'
+              - '.github/dependabot.yaml'
 
   lint-nix:
     name: Lint Nix
@@ -42,6 +49,9 @@ jobs:
     permissions:
       contents: read
     uses: $/.github/workflows/nix.lint.yaml
+    secrets:
+      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+      CACHIX_SIGNING_KEY: ${{ secrets.CACHIX_SIGNING_KEY }}
 
   lint-workflows:
     name: Lint workflows
@@ -50,12 +60,16 @@ jobs:
     permissions:
       contents: read
     uses: $/.github/workflows/workflows.lint.yaml
+    secrets:
+      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+      CACHIX_SIGNING_KEY: ${{ secrets.CACHIX_SIGNING_KEY }}
 
   ready:
     name: Ready
     needs: [lint-nix, lint-workflows]
     if: always()
     runs-on: ubuntu-24.04
+    permissions: {}
     steps:
       - name: Check dependencies
         if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')

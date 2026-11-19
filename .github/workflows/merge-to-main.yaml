@@ -20,17 +20,19 @@ jobs:
       nix: ${{ steps.filter.outputs.nix }}
     steps:
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
       - name: Detect changes
-        uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d
+        uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # ratchet:dorny/paths-filter@v4.0.3
         id: filter
         with:
           filters: |
             nix:
               - '*.nix'
+              - 'flake.lock'
+              - 'justfile'
               - 'overlays/**'
               - 'packages/**'
               - 'shells/**'
@@ -42,3 +44,6 @@ jobs:
     permissions:
       contents: read
     uses: $/.github/workflows/nix.build-and-push.yaml
+    secrets:
+      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+      CACHIX_SIGNING_KEY: ${{ secrets.CACHIX_SIGNING_KEY }}
