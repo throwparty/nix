@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794519073,
-        "narHash": "sha256-yeQuDPiyWskFcLobm5J7rImZARca2iVg3RNPQ7LxErg=",
+        "lastModified": 1796839917,
+        "narHash": "sha256-DwT55DSBUzCoUtJxWegTXkOZFv4N3BNRXnll9mvVcrk=",
         "owner": "encoredev",
         "repo": "encore-flake",
-        "rev": "21c977bed92581f032bc3ce300a791ab02971a7e",
+        "rev": "806975a59b7842287406654b7788050edf8e51b6",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797193024,
-        "narHash": "sha256-9XMfeGdXffTJrlrPOlbNn5mCBObheIGnb0gJiR+ZA48=",
+        "lastModified": 1797197790,
+        "narHash": "sha256-3LdOe4KVljVZk8H7tYNOYFzAJRT1BEBwY9ZK2Bsah9g=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "572ddb5040f44f24816b6ba89e70805ead8a8fe0",
+        "rev": "829c877c26fbb180efea3f32277b4def4057938b",
         "type": "github"
       },
       "original": {
@@ -69,11 +69,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794561628,
-        "narHash": "sha256-oWtItM1eQqkp9OJXq2/Zo10Y9Vu9PDE6O8JRjj4+EkE=",
+        "lastModified": 1797176844,
+        "narHash": "sha256-1UCh4V8vr2l/OrYeVgwVdDHORYG0XsY0PHi1rqJRqpg=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "84edd48f141b0c8910dffdd0296ddd577e829132",
+        "rev": "620b6d10bec8609fc1978eeab96076a56cbf8221",
         "type": "github"
       },
       "original": {
