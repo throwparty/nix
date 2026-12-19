@@ -50,6 +50,7 @@
     )
     // {
       inherit lib;
+      homeManagerModules.subtunnel = import ./modules/home-manager/subtunnel.nix;
       overlays.default = customOverlay;
       nixosConfigurations.builder-aarch64 = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
