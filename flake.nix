@@ -38,7 +38,9 @@
         };
       in
       {
-        packages.zizmor = pkgs.zizmor;
+        packages = {
+          inherit (pkgs) subtunnel zizmor;
+        };
         devShells = import ./shells/default.nix {
           inherit pkgs;
           inherit encore;
