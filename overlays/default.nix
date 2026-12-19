@@ -7,6 +7,7 @@ let
   };
 in
 {
+  subtunnel = final.callPackage ../packages/subtunnel { };
   zizmor = final.callPackage ../packages/zizmor/default.nix {
     inherit fetchCargoVendor;
     inherit (final) rust-bin makeRustPlatform;
