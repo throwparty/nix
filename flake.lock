@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797650229,
-        "narHash": "sha256-oHhKiQr0p7Q0SPDrtdOMHeG52dbQk3EbaOAFXrkExZ4=",
+        "lastModified": 1798080127,
+        "narHash": "sha256-ofVE75Lc5EmUNpFFy5zcj8XP3nVHWH1pcI1lS0wqEO4=",
         "owner": "encoredev",
         "repo": "encore-flake",
-        "rev": "a4cf6849786b4b16781daf268d633827f2e469f6",
+        "rev": "b07517dd78c5dc77313a8d6265172f38c1502e18",
         "type": "github"
       },
       "original": {
